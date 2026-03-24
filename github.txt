@@ -1,0 +1,7 @@
+1. Initialize a repository ===>
+2. Stage all the files except the media files 
+3. Commit the staged files
+4. Create a remote repository
+5. Link local repo to remote
+6. Push local changes to remote
+7. Clone existing remote into a different folder with a different name
