@@ -1,0 +1,38 @@
+Agenda
+
+1. What is CSS?
+
+    C - Cascading, SS - Stylesheet
+
+1b. Types of CSS
+
+    a. internal - inside your web document
+    b. external - in a separate file [not your web document]
+    c. inline - defined inside html attributes
+
+2. Importance of CSS - manage look and feel of web documents.
+
+3. CSS attributes - styling properties that can be applied to selected elements
+
+4. Selectors - identify elements (and their behaviors) in the web document.
+
+    tag ->
+    id ->
+    class ->
+
+    pseudo class
+
+
+
+Box Model
+
+1. Standard - width and height apply to content only
+
+    box-sizing: content-box
+
+2. Alternative - width and height apply to content, padding and border
+
+    box-sizing: border-box
+
+
+Flexbox

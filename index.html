@@ -4,13 +4,65 @@
         <title>
             Intro to HTML
         </title>
+
+        <link rel="stylesheet" href="main.css">
+
+        <style>
+
+        </style>
+
     </head>
 
     <body>
 
-        <header>
+        <header id="main-header">
+            <nav>
+                <ul class="nav-links">
+                    <li>
+                        <a href="#">Home</a>
+                    </li>
 
+                    <li>
+                        <a href="#">About</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Courses</a>
+                    </li>
+                </ul>
+            </nav>
+            <h1 class="fancy-title">CSS Mastery 101</h1>
         </header>
+
+
+        <main>
+            <section id="intro-section">
+                <h2>Understanding the box model</h2>
+                <p class="highlight-text">Every element is a rectangle that consists of content, padding, border and margin.</p>
+
+                <div class="box-container">
+                    <div class="box red-box">Margin</div>
+                    <div class="box blue-box">Border</div>
+                    <div class="box green-box">Padding</div>
+                </div>
+
+            </section>
+
+
+            <section id="data-section">
+                <h3>Regional Students</h3>
+                <div class="flex-wrapper">
+                    <ul style="color: teal; border: 2px solid black;">
+                        <li> Kenya </li>
+                        <li> Uganda </li>
+                        <li> Tanzania </li>
+                        <li> Senegal </li>
+                    </ul>
+                </div>
+            </section>
+
+        </main>
+
 
         <h1>Welcome Text</h1>
 
@@ -33,12 +85,7 @@
             <li> Senegal </li>
         </ol>
 
-        <ul>
-            <li> Kenya </li>
-            <li> Uganda </li>
-            <li> Tanzania </li>
-            <li> Senegal </li>
-        </ul>
+        
 
         <button>
             Go Home
