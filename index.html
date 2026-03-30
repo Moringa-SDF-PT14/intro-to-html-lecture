@@ -6,6 +6,7 @@
         </title>
 
         <link rel="stylesheet" href="main.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
         <style>
 
@@ -58,32 +59,60 @@
                         <li> Tanzania </li>
                         <li> Senegal </li>
                     </ul>
+
+                    <table class="styled-table">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Score</th>
+                                <th>Course</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Cindy</td>
+                                <td>90</td>
+                                <td>Fundamentals of JS</td>
+                            </tr>
+                            <tr>
+                                <td>Joe</td>
+                                <td>80</td>
+                                <td>Fundamentals of Python</td>
+                            </tr>
+                            <tr class="top-student">
+                                <td>Million</td>
+                                <td>100</td>
+                                <td>Maths and CS</td>
+                            </tr>
+                            
+
+                            <tfoot>
+                                <tr>
+                                    <td>CJM</td>
+                                    <td>270</td>
+                                    <td>3 Courses</td>
+                                </tr>
+                            </tfoot>
+
+                        </tbody>
+                    </table>
+
+
                 </div>
             </section>
 
+            <section id="form-section" class="content-block">
+                <form action="/abc.html" class="styled-form">
+                    <input type="date" name="dob" id="dob">
+                    <input type="text" name="first_name" id="first_name">
+                    <input type="tel" name="telephone" id="telephone">
+
+                    <input type="submit" class="btn-primary" value="Submit Details">
+                </form>
+            </section>
+
         </main>
-
-
-        <h1>Welcome Text</h1>
-
-        <h2>Welcome Text</h2>
-
-        <h3>Welcome Text</h3>
-
-        <h4>Welcome Text</h4>
-
-        <h5>Welcome Text</h5>
-        
-        <h6>Welcome Text</h6>
-
-        <p> Hello HTML </p> 
-
-        <ol type="I">
-            <li> Kenya </li>
-            <li> Uganda </li>
-            <li> Tanzania </li>
-            <li> Senegal </li>
-        </ol>
 
         
 
@@ -104,50 +133,9 @@
             alt="Image of a software engineer"
             src="https://images.unsplash.com/photo-1597239450996-ea7c2c564412?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" >
 
-        <form action="/abc.html">
-            <input type="date" name="dob" id="dob">
-            <input type="text" name="first_name" id="first_name">
-            <input type="tel" name="telephone" id="telephone">
 
-            <input type="submit">
-        </form>
 
-        <table>
-            <thead>
-                <tr>
-                    <th>Name</th>
-                    <th>Score</th>
-                    <th>Course</th>
-                </tr>
-            </thead>
-
-            <tbody>
-                <tr>
-                    <td>Cindy</td>
-                    <td>90</td>
-                    <td>Fundamentals of JS</td>
-                </tr>
-                <tr>
-                    <td>Joe</td>
-                    <td>80</td>
-                    <td>Fundamentals of Python</td>
-                </tr>
-                <tr>
-                    <td>Million</td>
-                    <td>100</td>
-                    <td>Maths and CS</td>
-                </tr>
-
-                <tfoot>
-                    <tr>
-                        <td>CJM</td>
-                        <td>270</td>
-                        <td>3 Courses</td>
-                    </tr>
-                </tfoot>
-
-            </tbody>
-        </table>
+        
 
 
         <iframe
@@ -204,7 +192,7 @@
 
         <span></span>
 
-        <section>
+        <section id="random-section">
             <h2>This is a section</h2>
         </section>
 
